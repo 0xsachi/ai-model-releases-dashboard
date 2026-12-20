@@ -188,7 +188,7 @@
 
 <header>
   <h1>Anticipated AI Model Releases</h1>
-  <div class="subtitle">Tracking upcoming frontier and open-source models &middot; Last updated 2026-12-13</div>
+  <div class="subtitle">Tracking upcoming frontier and open-source models &middot; Last updated 2026-12-20</div>
 </header>
 
 <div class="container">
@@ -239,7 +239,7 @@
   <footer>
     <p>All dates are rumored/speculated unless marked Confirmed. Frontier labs typically do not disclose parameter counts for recent models.</p>
     <p>Data sourced from public reporting, lab blogs, r/LocalLLaMA, and industry analysis. Click &ldquo;Ref&rdquo; for the primary source.</p>
-    <p>Last updated: 2026-12-13.</p>
+    <p>Last updated: 2026-12-20.</p>
   </footer>
 
 </div>
@@ -282,7 +282,7 @@ const DATA = [
     params: "~1.2T (MoE, unconfirmed leak spec)",
     modality: "Text",
     confidence: "Rumored",
-    notes: "Still absent from DeepSeek's official API catalog as of October 25, 2026—catalog lists deepseek-v4-flash and deepseek-v4-pro, but no R2 identifier; DeepSeek-V4 (V4-Pro 1.6T total/~49B active and V4-Flash 284B total/~13B active), shipped Apr 24, 2026, unified the V-series and R-series lines—both endpoints ship with 'thinking mode' on by default; DeepSeek V4.1 Flash released September 10, 2026 (552B MoE, multimodal text+image, MIT license, open weights on Hugging Face, surpasses V4-Pro on several benchmarks)—this is a new efficient model distinct from R2; CEO Liang Wenfeng previously paused a 1.2T-MoE R2 design over performance dissatisfaction; a training run on Huawei Ascend hardware failed, requiring a pivot back to Nvidia GPUs; circulating leak specs (double R1's scale, 5.2 PB training data) are unconfirmed; DeepSeek officially denied a March 2026 launch and an earlier August 2026 rumor; an insider confirmed to Tencent Technology (Aug 2026) that there are no plans to release R2 during August 15–30; DeepSeek-V4-Pro-0813 checkpoint reached general availability August 13, 2026; no R2 official announcement as of December 13, 2026.",
+    notes: "Still absent from DeepSeek's official API catalog as of October 25, 2026—catalog lists deepseek-v4-flash and deepseek-v4-pro, but no R2 identifier; DeepSeek-V4 (V4-Pro 1.6T total/~49B active and V4-Flash 284B total/~13B active), shipped Apr 24, 2026, unified the V-series and R-series lines—both endpoints ship with 'thinking mode' on by default; DeepSeek V4.1 Flash released September 10, 2026 (552B MoE, multimodal text+image, MIT license, open weights on Hugging Face, surpasses V4-Pro on several benchmarks)—this is a new efficient model distinct from R2; CEO Liang Wenfeng previously paused a 1.2T-MoE R2 design over performance dissatisfaction; a training run on Huawei Ascend hardware failed, requiring a pivot back to Nvidia GPUs; circulating leak specs (double R1's scale, 5.2 PB training data) are unconfirmed; DeepSeek officially denied a March 2026 launch and an earlier August 2026 rumor; an insider confirmed to Tencent Technology (Aug 2026) that there are no plans to release R2 during August 15–30; DeepSeek-V4-Pro-0813 checkpoint reached general availability August 13, 2026; no R2 official announcement as of December 20, 2026; an unconfirmed report (Dec 14) says a DeepSeek 4.2 Flash is in canary testing.",
     url: "https://manifold.markets/Bayesian/when-will-deepseek-release-r2"
   },
   {
@@ -290,13 +290,26 @@ const DATA = [
     codename: "",
     company: "MiniMax",
     source: "Open",
-    date: "Q4 2026 / Q1 2027 (Q3 and Q4 2026 windows missed; Q4 expires Dec 31; possibly renamed M3.1 Pro; no official date as of Dec 6, 2026)",
+    date: "Q4 2026 / Q1 2027 (Q3 and Q4 2026 windows missed; Q4 expires Dec 31; possibly renamed M3.1 Pro; no official date as of Dec 20, 2026; MiniMax M4 launched Dec 3-4 and may supersede)",
     dateSort: "2026-10",
     params: "~2.7T (MoE; active params not disclosed)",
     modality: "Multimodal",
     confidence: "Rumored",
     notes: "Reported by The Information (Juro Osawa) on July 8, 2026 citing two people familiar with the plans; 2.7T total parameters would be approximately 6x larger than MiniMax M3 (428B MoE / ~23B active, open weights on HuggingFace since June 7, 2026, 1M-token context, native multimodal text/image/video input, computer use); Reuters reported in early September 2026 that MiniMax is training what may be the world's largest open-weight model, with a release possible before end of Q3 2026—the Q3 deadline expired September 30, 2026 with no release; active parameter count not disclosed; license terms unconfirmed—MiniMax's prior 'open' releases used custom community licenses with commercial restrictions, not Apache/MIT; MiniMax M3.1 Flash launched October 19, 2026 as a smaller companion model (not the M3 Pro flagship): priced at $0.15/$0.60 per M input/output tokens, ~3× faster than M3, open weights reportedly published ~October 23; the larger flagship (M3 Pro, possibly now internally called M3.1 Pro) remains in training with no official release date announced; MiniMax has not issued an official announcement for the large model; Q4 2026 expires December 31 with no launch; the model may now be internally called M3.1 Pro, referenced in the October 2026 M3.1 Flash announcement as a future Pro variant with higher intelligence ceiling; no official announcement or release date as of December 13, 2026.",
     url: "https://www.theinformation.com/briefings/exclusive-chinas-minimax-plans-launch-2-7-trillion-parameter-model"
+  },
+  {
+    model: "MiniMax M4 (open weights)",
+    codename: "",
+    company: "MiniMax",
+    source: "Open",
+    date: "TBD (M4 API launched Dec 3-4, 2026; open weights promised, no date announced)",
+    dateSort: "2027-01",
+    params: "Unknown",
+    modality: "Multimodal",
+    confidence: "Rumored",
+    notes: "MiniMax launched M4 on December 3-4, 2026 via its API and paid plans (reported by VentureBeat and others), optimized for non-Nvidia chips; open weights are promised 'later' with no date or license announced; parameter count and architecture details not confirmed in sources reviewed; relationship to the long-rumored 2.7T M3 Pro (The Information, July 2026) is unclear—M4 may supersede it. Listed here because the open-weight release is the pending item.",
+    url: "https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
   },
   {
     model: "Qwen 4",
@@ -388,19 +401,6 @@ const DATA = [
     confidence: "Speculated",
     notes: "No official announcement from Anthropic as of December 13, 2026; unverified user reports on X describe receiving responses from an informally labeled 'Opus 5.6' through the standard Claude interface and through an Opus 5.5 Extra route in Claude Code—these have not been confirmed by Anthropic and were publicly dismissed by commentator Matt Berman; Claude Opus 5.5 (model ID claude-opus-5-5, launched September 22, 2026) is confirmed as the most recent Opus as of December 1, 2026 on Anthropic's models page; Claude Sonnet 4.6 is scheduled for removal from the model selector on December 8, 2026; a third-party countdown projects ~December 21, 2026 based on release cadence; no model ID, pricing, context window, or system card published for Opus 5.6; no official Anthropic release date as of December 13, 2026.",
     url: "https://emergent.sh/news/claude-opus-5-6-release-date"
-  },
-  {
-    model: "GPT-6.3",
-    codename: "",
-    company: "OpenAI",
-    source: "Closed",
-    date: "Late December 2026 (speculated; Polymarket median ~Dec 12; no official OpenAI announcement as of Dec 13, 2026)",
-    dateSort: "2026-12",
-    params: "Unknown",
-    modality: "Multimodal",
-    confidence: "Speculated",
-    notes: "GPT-6 Astra launched September 3, 2026; GPT-6.2 Astra and Sol variants were added to the OpenAI API on November 17, 2026; GPT-6.3 is a speculated next iteration based on OpenAI's approximate 10–12 week release cadence between GPT-6 variants; Polymarket prediction markets had the median estimate at approximately December 12, 2026 but no launch occurred on that date; no model ID, pricing, context window, or system card published for GPT-6.3; no official OpenAI announcement as of December 13, 2026.",
-    url: "https://axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman"
   }
 ];
 
